@@ -33,9 +33,10 @@ def load_best_estimator():
     import os
     import pickle
 
-    if not os.path.exists("estimator.pickle"):
+    estimator_path = "homework/estimator.pickle"
+    if not os.path.exists(estimator_path):
         return None
-    with open("estimator.pickle", "rb") as file:
+    with open(estimator_path, "rb") as file:
         estimator = pickle.load(file)
 
     return estimator
